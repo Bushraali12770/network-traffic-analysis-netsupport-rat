@@ -1,0 +1,5 @@
+      4 DESKTOP-5OMVI3L<00>,DESKTOP-5OMVI3L<00> (Workstation/Redirector)
+      4 DESKTOP-5OMVI3L<20>,DESKTOP-5OMVI3L<20> (Server service)
+      4 THELUCKYTURKEY<00>,THELUCKYTURKEY<00> (Workstation/Redirector)
+     10 THELUCKYTURKEY<1d>
+     25 THELUCKYTURKEY<1d>,THELUCKYTURKEY<1d> (Local Master Browser)
